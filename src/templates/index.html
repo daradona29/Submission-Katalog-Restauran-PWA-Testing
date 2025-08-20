@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BistroBliss</title>
+    <link rel="stylesheet" type="text/html" href="src\styles\main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arima:wght@100..700&display=swap" rel="stylesheet" type="text/css">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="icon" href="./icons/logowhite.jpg">
+    <!-- <link rel="manifest" href="./app.webmanifest"> -->
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" id="skip-link">Skip to Content</a>
+    <nav id="navigationDrawer">
+      <div class="logo">
+        <a href="#" class="appbar-logo" tabindex="0">Bistro<span>Bliss</span></a>
+    </div>
+    <div id="nav-icon" class="nav-icon" tabindex="0">
+      <i data-feather="menu"></i>
+    </div>
+    <ul id="nav-list" class="sembunyi">
+      <li><a href="#/home">Home</a></li>
+      <li><a id='Navfavorite' href="#/favorites">Favorite</a></li>
+      <li><a href="#" id="add-to-home-screen" style="display: none;">Add to Home Screen</a></li>
+      <li><a href="https://www.linkedin.com/in/daradona/" target="_blank">About Us</a></li>
+    </ul>
+    </nav>
+    <div class="hero">
+      <picture class="hero__picture">
+        <source srcset="/images/hero-image_2-large.jpg" media="(min-width: 1000px)">
+        <source srcset="/images/hero-image_2-small.jpg" media="(min-width: 600px)">
+        <img srcset="/images/hero-image_2-small.jpg" alt="Temukan Sensasi Kuliner di Setiap Sudut Kota">
+      </picture>
+      <div class="hero__inner">
+        <h1 class="hero__title">Temukan Sensasi Kuliner di Setiap Sudut Kota</h1>
+        <p class="hero__tagline">
+          Rasakan pengalaman kuliner terbaik dengan menjelajahi restoran pilihan dan cita rasa yang tak terlupakan.
+        </p>
+      </div>
+    </div>
+
+    <main id="main-content">
+    </main>
+    <section class="promo">
+      <div class="promo-diskon">
+        <h1 class="promo-diskon_label" tabindex="0">Promo<span>Potongan Harga</span></h1>
+        <div class="posts">
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://s3.giladiskon.com/images/deals/deals-promo-burger-king-berkah-maret-2024-1709280323.webp"
+            alt="Promo Burger King"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 45%">45% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Burger King</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://foto.kontan.co.id/Yi7WUuJgItFoslIgPZ5YTdzvDGI=/smart/filters:format(webp)/2023/07/10/1997496678p.jpg"
+            alt="Promo Chatime"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount"tabindex="0" aria-label="Diskon 50%">50% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Chatime</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.8 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://s3.giladiskon.com/images/deals/thumbnails/deals-promo-mie-gacoan-diskon-sd-35-dengan-pembelian-grabfood-1680668709.jpg"
+            alt="Promo Gacoan"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 35%">35% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Gacoan</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://i0.wp.com/promopedia.id/wp-content/uploads/2023/03/Promo-Kopi-Janji-Jiwa-Terbaru-Maret-2023-1.jpg?fit=1080%2C1080&ssl=1"
+            alt="Promo Kopi Janji Jiwa"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 45%">45% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Kopi Janji Jiwa & Jiwa Toast</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://katalogpromosi.com/wp-content/uploads/2023/08/promo-hokben-drive-thru-10082023-03.jpg"
+            alt="Promo HokBen"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 30%">30% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Hoka Hoka Bento</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.8 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://images.squarespace-cdn.com/content/v1/5fa1095912d2fc6dfc63ac9c/1626666757275-1D1T54229TAFT4SG60ON/image-asset.jpeg"
+            alt="Promo Kopi Kenangan"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 40%">40% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Kopi Kenangan</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://pbs.twimg.com/media/EXU7imfUYAIZyQN.jpg"
+            alt="Promo McDonald's"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 25%">25% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">McDonald's</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZYmqJhYP8XJWhDFqbz5zryFi658tMlUA0MldhbEg8j-KjMd1p4udWYTPBthcJ4jBSLyiwxQbhbwcIt0E6pDP-e7oMC3O7afsLxWkC-rveMPKNsPdTBn1mqGrJgt2_7XnJH06phLanyi3G6GxDGPPGtFk9gIdOVD0AF_hRvVrAMiDNEtuTncZ8m4ZCCWCH/s1600/phd_0208hd.jpg"
+            alt="Promo Pizza Hut"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 35%">35% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Pizza Hut</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+          <article class="post-promo">
+            <div class="post-promo_wrapper">
+            <img
+            class="post-promo_thumbnail"
+            src="https://caripromo.id/images/makanan/promo-makanan-richeese-factory-3-for-rp50000.jpg"
+            alt="Promo Richeese Factory"/>
+            <div class="post-promo_discount-box">
+              <span class="post-promo_discount" tabindex="0" aria-label="Diskon 40%">40% off</span>
+          </div>
+          </div>
+            <div class="post-promo_content">
+              <h2 class="post-promo_name" tabindex="0" style="font-size: 20px;">Richeese Factory</h2>
+              <p class="post-promo_rating">
+                <i data-feather="star"></i>
+                <span>4.7 / 5</span>
+              </p>
+            </div>
+          </article>
+        </div>            
+    </section>
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2024 BistroBliss. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="src\scripts\index.js"></script>
+  </body>
+  <script>
+    feather.replace();
+  </script>
+</html>
